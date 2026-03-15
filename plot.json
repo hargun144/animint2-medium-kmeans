@@ -1,0 +1,585 @@
+{
+ "geoms": {
+ "geom1_point_plot1": {
+ "geom": "point",
+"classed": "geom1_point_plot1",
+"aes": {
+ "x": "x",
+"y": "y",
+"colour": "cluster",
+"clickSelects": "cluster",
+"showSelected1": "iter",
+"showSelected2": "cluster" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        3,
+"showSelected": [ "iter", "cluster" ],
+"clickSelects": "cluster",
+"help_showSelected": [ "iter", "cluster" ],
+"help_clickSelects": "cluster" 
+},
+"types": {
+ "colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"clickSelects": "factor",
+"showSelected1": "integer",
+"showSelected2": "factor",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom2_point_plot1": {
+ "geom": "point",
+"classed": "geom2_point_plot1",
+"aes": {
+ "x": "x",
+"y": "y",
+"colour": "cluster",
+"showSelected1": "iter",
+"showSelected2": "cluster" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        8,
+"shape": "x",
+"showSelected": [ "iter", "cluster" ],
+"help_showSelected": [ "iter", "cluster" ] 
+},
+"types": {
+ "colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"showSelected1": "integer",
+"showSelected2": "factor",
+"PANEL": "integer",
+"group": "character",
+"fill": "rgb" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"subset_order": [
+ "showSelected1",
+"showSelected2" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom3_tallrect_plot2": {
+ "geom": "tallrect",
+"classed": "geom3_tallrect_plot2",
+"aes": {
+ "xmin": "iter - 0.5",
+"xmax": "iter + 0.5",
+"clickSelects": "iter" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"alpha":      0.3,
+"clickSelects": "iter",
+"help_clickSelects": "iter" 
+},
+"types": {
+ "xmin": "numeric",
+"xmax": "numeric",
+"clickSelects": "integer",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom4_line_plot2": {
+ "geom": "line",
+"classed": "geom4_line_plot2",
+"aes": {
+ "x": "iter",
+"y": "x",
+"colour": "cluster",
+"showSelected1": "cluster" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"showSelected": "cluster",
+"help_showSelected": "cluster" 
+},
+"types": {
+ "colour": "rgb",
+"x": "numeric",
+"y": "numeric",
+"showSelected1": "factor",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+} 
+},
+"time": {
+ "variable": "iter",
+"ms":      800,
+"sequence": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10" ] 
+},
+"selectors": {
+ "cluster": {
+ "type": "multiple",
+"legend": true,
+"is.variable.value": false,
+"clickSelects": true,
+"showSelected": true,
+"selected": [ "3", "2", "1" ],
+"levels": [ "3", "2", "1" ],
+"update": [
+ "geom1_point_plot1",
+"geom2_point_plot1",
+"geom4_line_plot2" 
+] 
+},
+"iter": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"clickSelects": true,
+"selected": "1",
+"levels": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10" ],
+"update": [
+ "geom1_point_plot1",
+"geom2_point_plot1",
+"geom3_tallrect_plot2" 
+] 
+} 
+},
+"plots": {
+ "plot1": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "cluster": {
+ "guide": "legend",
+"geoms": [ "point", "point" ],
+"title": "cluster",
+"class": "cluster",
+"selector": "cluster",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "pointcolour": "#619CFF",
+"pointshape": "x",
+"pointsize":        8,
+"pointstroke":      0.5,
+"label": "3" 
+},
+{
+ "pointcolour": "#00BA38",
+"pointshape": "x",
+"pointsize":        8,
+"pointstroke":      0.5,
+"label": "2" 
+},
+{
+ "pointcolour": "#F8766D",
+"pointshape": "x",
+"pointsize":        8,
+"pointstroke":      0.5,
+"label": "1" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -2,
+      -1,
+       0,
+       1,
+       2 
+] 
+],
+"y": [
+ [
+       -3,
+      -2,
+      -1,
+       0,
+       1 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     -2.5,
+      -2,
+    -1.5,
+      -1,
+    -0.5,
+       0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5 
+] 
+],
+"y": [
+ [
+       -3,
+    -2.5,
+      -2,
+    -1.5,
+      -1,
+    -0.5,
+       0,
+     0.5,
+       1,
+     1.5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       -2,
+      -1,
+       0,
+       1,
+       2 
+],
+"xlab": [
+ "-2",
+"-1",
+"0",
+"1",
+"2" 
+],
+"xrange": [ -2.90361,   2.5338 ],
+"xline": true,
+"xticks": true,
+"y": [
+       -3,
+      -2,
+      -1,
+       0,
+       1 
+],
+"ylab": [
+ "-3",
+"-2",
+"-1",
+"0",
+"1" 
+],
+"yrange": [ -3.221531, 1.804168 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "x",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "y",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-2",
+"-1",
+"0",
+"1",
+"2" 
+],
+"ylabs": [
+ "-3",
+"-2",
+"-1",
+"0",
+"1" 
+],
+"title": "K-means Clustering - Click a cluster to select it",
+"title_size": "13.2pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom1_point_plot1",
+"geom2_point_plot1" 
+] 
+},
+"plot2": {
+ "panel_margin_lines":     0.25,
+"legend": {
+ "cluster": {
+ "guide": "legend",
+"geoms": "path",
+"title": "cluster",
+"class": "cluster",
+"selector": "cluster",
+"is_discrete": true,
+"legend_type": "colour",
+"text_size": "8.8pt",
+"title_size": "11pt",
+"entries": [
+ {
+ "pathcolour": "#619CFF",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "3" 
+},
+{
+ "pathcolour": "#00BA38",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "2" 
+},
+{
+ "pathcolour": "#F8766D",
+"pathsize":      0.5,
+"pathlinetype":        1,
+"label": "1" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#EBEBEB",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": [],
+"grid_major": {
+ "colour": "#FFFFFF",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        0,
+     2.5,
+       5,
+     7.5,
+      10 
+] 
+],
+"y": [
+ [
+       -1,
+       0,
+       1 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FFFFFF",
+"size":     0.25,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        0,
+    1.25,
+     2.5,
+    3.75,
+       5,
+    6.25,
+     7.5,
+    8.75,
+      10 
+] 
+],
+"y": [
+ [
+       -1,
+    -0.5,
+       0,
+     0.5,
+       1,
+     1.5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+        0,
+     2.5,
+       5,
+     7.5,
+      10 
+],
+"xlab": [
+ "0.0",
+"2.5",
+"5.0",
+"7.5",
+"10.0" 
+],
+"xrange": [        0,       11 ],
+"xline": true,
+"xticks": true,
+"y": [
+       -1,
+       0,
+       1 
+],
+"ylab": [
+ "-1",
+"0",
+"1" 
+],
+"yrange": [ -1.077702, 1.808057 ],
+"yline": true,
+"yticks": true 
+},
+"xtitle": "iter",
+"strip_text_xsize": "11pt",
+"xsize": "11pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "x",
+"strip_text_ysize": "11pt",
+"ysize": "11pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "0.0",
+"2.5",
+"5.0",
+"7.5",
+"10.0" 
+],
+"ylabs": [
+ "-1",
+"0",
+"1" 
+],
+"title": "Centroid X position over iterations",
+"title_size": "13.2pt",
+"options": {
+ "width":      400,
+"height":      400 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom3_tallrect_plot2",
+"geom4_line_plot2" 
+] 
+} 
+},
+"source": "https://github.com/hargun144/animint2-test",
+"title": "K-means Clustering Animation" 
+}
